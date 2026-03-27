@@ -1,7 +1,5 @@
-<<<<<<< HEAD
 aaaaaaaaa
 bbbbbbb 
 ccccccddd
 쿠폰기능 만드는 기깔난 코드임g
-=======
->>>>>>> parent of 067fd54 (두번째수정임)
+다른기능 추가함
